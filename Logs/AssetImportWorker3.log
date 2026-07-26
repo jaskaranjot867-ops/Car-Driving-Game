@@ -1,0 +1,708 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.0/staging' branch; Version is '6000.0.79f1 (4e8d7afad3cd) revision 5148026'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16054 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-PC" at "2026-07-24T15:50:10.0201458Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-07-24T15:50:10Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.79f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker3
+-projectPath
+C:/Users/PC/My project (4)
+-logFile
+Logs/AssetImportWorker3.log
+-srvPort
+55993
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/PC/My project (4)
+C:/Users/PC/My project (4)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [1876]  Target information:
+
+Player connection [1876]  * "[IP] 10.67.146.123 [Port] 0 [Flags] 2 [Guid] 4140096463 [EditorId] 4140096463 [Version] 1048832 [Id] WindowsEditor(7,Happy) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [1876] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [1876] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16140, path: "C:/Program Files/Unity/Hub/Editor/6000.0.79f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              4125605d343946a19db687b1b268537c
+  Correlation Id:          050e3645461f2077213a955e0156b2ca
+  External correlation Id: 4500849254839991102
+  Machine Id:              YP1w50F6ICk08cZyVsSnTAaICHk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-PC" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-PC-notifications" at "2026-07-24T15:50:10.073689Z"
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 5.15 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.79f1 (4e8d7afad3cd)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.79f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/PC/My project (4)/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 4GB Laptop GPU (ID=0x25ab)
+    Vendor:   NVIDIA
+    VRAM:     3965 MB
+    Driver:   32.0.15.9186
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.79f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.79f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.79f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56604
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.79f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001851 seconds.
+- Loaded All Assemblies, in  0.305 seconds
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.248 seconds
+Domain Reload Profiling: 552ms
+	BeginReloadAssembly (104ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (122ms)
+		LoadAssemblies (102ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (119ms)
+			TypeCache.Refresh (118ms)
+				TypeCache.ScanAssembly (108ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (249ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (216ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (45ms)
+			ProcessInitializeOnLoadAttributes (113ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469939888380-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.634 seconds
+Refreshing native plugins compatible for Editor in 0.96 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 1.33 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.479 seconds
+Domain Reload Profiling: 1111ms
+	BeginReloadAssembly (145ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (420ms)
+		LoadAssemblies (287ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (205ms)
+			TypeCache.Refresh (145ms)
+				TypeCache.ScanAssembly (133ms)
+			BuildScriptInfoCaches (48ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (479ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (394ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (270ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.13 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6378 unused Assets / (5.8 MB). Loaded Objects now: 6909.
+Memory consumption went from 124.3 MB to 118.6 MB.
+Total: 6.147600 ms (FindLiveObjects: 0.379600 ms CreateObjectMapping: 0.404100 ms MarkObjects: 3.505300 ms  DeleteObjects: 1.857800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 196779.394997 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Drivetrain.mat
+  artifactKey: Guid(05b59c5bb79f98449b153cf87d6cd0e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Drivetrain.mat using Guid(05b59c5bb79f98449b153cf87d6cd0e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a04c548f088fc6a9f767e56140fca1df') in 0.1313755 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.750935 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/Spare Tire.prefab
+  artifactKey: Guid(eae5b89c104ecbc44be0949d1ce0f946) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/Spare Tire.prefab using Guid(eae5b89c104ecbc44be0949d1ce0f946) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '23dc87d0949402c958628172d944e3b0') in 0.0335452 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.755027 seconds.
+  path: Assets/Readme.asset
+  artifactKey: Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Readme.asset using Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8355277b2d1c4f048797be3737068dda') in 0.05766 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/More Prefabs/Logic only/Ezereal Car Controller.prefab
+  artifactKey: Guid(00480bf98656a3a44bff34fa5517ec93) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/More Prefabs/Logic only/Ezereal Car Controller.prefab using Guid(00480bf98656a3a44bff34fa5517ec93) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e36e92db6842e67800c129919600f26') in 0.2979502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Scripts/EzerealLightController.cs
+  artifactKey: Guid(f3bf8a03c20efa549a4537d8810b36f2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Scripts/EzerealLightController.cs using Guid(f3bf8a03c20efa549a4537d8810b36f2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a89de5e49958d21bfc63ac1c0401f22f') in 0.0137533 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Inner Wheel Arches Color.mat
+  artifactKey: Guid(81dee1ceca3d5de46a585b3b136f6712) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Inner Wheel Arches Color.mat using Guid(81dee1ceca3d5de46a585b3b136f6712) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c3a95df4743e4224a280aebe5b96862') in 0.0190989 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Skybox - Day.mat
+  artifactKey: Guid(90318c1ce24007348bfeeafa3f06a0d9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Skybox - Day.mat using Guid(90318c1ce24007348bfeeafa3f06a0d9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '43d39084ca3870337821e8099d06d7d6') in 0.017063 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Drivetrain.mat
+  artifactKey: Guid(05b59c5bb79f98449b153cf87d6cd0e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Drivetrain.mat using Guid(05b59c5bb79f98449b153cf87d6cd0e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1790d8b7fc72640a64c2731546eb66a3') in 0.0186073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Help/Quick Start Guide.txt
+  artifactKey: Guid(fc68d059ccd378f4b885966b7b6b82f3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Help/Quick Start Guide.txt using Guid(fc68d059ccd378f4b885966b7b6b82f3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e835c5b43ed0b4b117c30ee651f2cadd') in 0.0144477 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Skybox - Night.mat
+  artifactKey: Guid(181dbfc3f98c16044ab1817b7174e784) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Skybox - Night.mat using Guid(181dbfc3f98c16044ab1817b7174e784) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2dd69e1aaf1c5cc278b391dab975f3c6') in 0.0138633 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Help/Bed Rack placement.txt
+  artifactKey: Guid(a05e06181777b304fae59552a11ad42c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Help/Bed Rack placement.txt using Guid(a05e06181777b304fae59552a11ad42c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '65f602556af2bb20348f79751ec7bd8d') in 0.0166016 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Screen.mat
+  artifactKey: Guid(ad87c86f68bd6fb4e92cab0374ae2c91) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Screen.mat using Guid(ad87c86f68bd6fb4e92cab0374ae2c91) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c07271fbdcd7d187b1f2430a3c10aa04') in 0.0153522 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Turn Signal Screen.mat
+  artifactKey: Guid(fc3c9a38c01700b4da2ac448fface538) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Turn Signal Screen.mat using Guid(fc3c9a38c01700b4da2ac448fface538) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cc356173fd6a950b7229700fc402a7d2') in 0.0168289 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Box Color.mat
+  artifactKey: Guid(3a9915e74de065e4db7c0ed855123be3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Box Color.mat using Guid(3a9915e74de065e4db7c0ed855123be3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e1b628e60df11a9a2cb3408b7c472217') in 0.0163549 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/Turn Signals.mat
+  artifactKey: Guid(5c0ca575f928478448bd808c22f26ef3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/Turn Signals.mat using Guid(5c0ca575f928478448bd808c22f26ef3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b58e88857b092056119bc2c809e2789') in 0.0160602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Under Car.mat
+  artifactKey: Guid(53e22f707fdef9d4bb43a2b34eb26a7a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Under Car.mat using Guid(53e22f707fdef9d4bb43a2b34eb26a7a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '128abaf53c19d42f67540deb34752c05') in 0.0156595 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Interior Floor.mat
+  artifactKey: Guid(60073513a6cf00f499cd2b4bb8eb8550) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Interior Floor.mat using Guid(60073513a6cf00f499cd2b4bb8eb8550) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '634a2c92ffff48da3c10024175e85676') in 0.0190931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Trunk Floor.mat
+  artifactKey: Guid(84ddbc23c5d119341847f65b4ef06258) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Trunk Floor.mat using Guid(84ddbc23c5d119341847f65b4ef06258) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '624c30cb5d80bf6913c1ac38e01b0eb2') in 0.0183305 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000461 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/Bed Rack for Electrick Truck.prefab
+  artifactKey: Guid(851865ee6bcc6eb47983a379f2464a35) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/Bed Rack for Electrick Truck.prefab using Guid(851865ee6bcc6eb47983a379f2464a35) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ec7cd59e3eaf5f0b6cc2bc2798995609') in 0.0273766 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Windshield Plastic.mat
+  artifactKey: Guid(c4cd4bb936d52fc4b99c1bf8d12d24b2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Windshield Plastic.mat using Guid(c4cd4bb936d52fc4b99c1bf8d12d24b2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e33e61ccb0dd01fbc32c70250c505d35') in 0.0160632 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Trunk Arches.mat
+  artifactKey: Guid(a37d53c8d38a31e409a332d1489bb712) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Trunk Arches.mat using Guid(a37d53c8d38a31e409a332d1489bb712) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b49ad080a77610e15fcda3712bda4099') in 0.0185511 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Scripts/EzerealSoundController.cs
+  artifactKey: Guid(5707f3d444e74e448b0300d63ac53576) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Scripts/EzerealSoundController.cs using Guid(5707f3d444e74e448b0300d63ac53576) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4a8cfd511229eb9fd4ffabb4469fdd48') in 0.0143574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/More Prefabs/Truck only/Electric Truck.prefab
+  artifactKey: Guid(5764d0ee1a80056409a11785141d3c0a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/More Prefabs/Truck only/Electric Truck.prefab using Guid(5764d0ee1a80056409a11785141d3c0a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '14550f5b6cfe7ebf6fc17e44db48bae4') in 0.0546448 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 499
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/White Light.mat
+  artifactKey: Guid(52b5949a60e38b04891f4d447df956f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/White Light.mat using Guid(52b5949a60e38b04891f4d447df956f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3ba630828bbd03c394dea4c6cebb973e') in 0.0171134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Ground.mat
+  artifactKey: Guid(98fc05d8b8ccaab40a90eef7827d137a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Ground.mat using Guid(98fc05d8b8ccaab40a90eef7827d137a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa70aa1c19c8b9efcace04a39f65c60e') in 0.0311044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/More Prefabs/Without Cameras/Electric Truck - Ready To Drive.prefab
+  artifactKey: Guid(7b6d50e0b35589543aacf007351ac483) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/More Prefabs/Without Cameras/Electric Truck - Ready To Drive.prefab using Guid(7b6d50e0b35589543aacf007351ac483) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '55acb6e312889d05708e233a2aa10666') in 0.0346926 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 531
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/Spare Tire.prefab
+  artifactKey: Guid(eae5b89c104ecbc44be0949d1ce0f946) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Prefabs/Spare Tire.prefab using Guid(eae5b89c104ecbc44be0949d1ce0f946) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '13222c81207e770615dc8f2423912798') in 0.0220097 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Scripts/Demo/Restart.cs
+  artifactKey: Guid(2ed10bb776776ed4093c534cf60bd0f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Scripts/Demo/Restart.cs using Guid(2ed10bb776776ed4093c534cf60bd0f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0dc1ed41dff19b8eb88d3f93e46879de') in 0.0144568 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.234797 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Interior.mat
+  artifactKey: Guid(0cd16ab25949b574b95bfa49fade5647) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Interior.mat using Guid(0cd16ab25949b574b95bfa49fade5647) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b3843ff1b9f6e981fd454026d2da614') in 0.0172263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Handbrake Handle.mat
+  artifactKey: Guid(fbcf59836d879f6408a8be167a929e36) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Handbrake Handle.mat using Guid(fbcf59836d879f6408a8be167a929e36) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5b31df2e14a32d3c811f5c27f517a706') in 0.0191354 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Screen.mat
+  artifactKey: Guid(ad87c86f68bd6fb4e92cab0374ae2c91) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Screen.mat using Guid(ad87c86f68bd6fb4e92cab0374ae2c91) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5fee7b3b720f3ba41b05761857b739c5') in 0.0170298 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/Interior Dashboard Light.mat
+  artifactKey: Guid(37d5b378d22ee1a4796b7956a1768d91) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/Interior Dashboard Light.mat using Guid(37d5b378d22ee1a4796b7956a1768d91) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '49a28ff43f1f98cc963daf57b0a7b2fc') in 0.0181258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Door.mat
+  artifactKey: Guid(80e20a0775052c7479bd3675e4966e48) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Door.mat using Guid(80e20a0775052c7479bd3675e4966e48) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'daf8217445b88b00107322ff8905e2b8') in 0.0223009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Seat Frame.mat
+  artifactKey: Guid(ae303df5aa018c240ba5188276251795) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Interior/Seat Frame.mat using Guid(ae303df5aa018c240ba5188276251795) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64bffe2af623618cc1005792070bd639') in 0.0172154 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/White Light.mat
+  artifactKey: Guid(52b5949a60e38b04891f4d447df956f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Lights/White Light.mat using Guid(52b5949a60e38b04891f4d447df956f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c02b3bbba6a602797f81e8eb245aaa6c') in 0.0173542 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Main Color.mat
+  artifactKey: Guid(a6f3c4eb559f9a04a991f8990c2465ae) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Main Color.mat using Guid(a6f3c4eb559f9a04a991f8990c2465ae) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e789cfe706f584e40e2b0f39ae526972') in 0.0405486 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Ground.mat
+  artifactKey: Guid(98fc05d8b8ccaab40a90eef7827d137a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Demo Scene/Ground.mat using Guid(98fc05d8b8ccaab40a90eef7827d137a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa01f7fab41385c84504a96222886d44') in 0.0585022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Trunk.mat
+  artifactKey: Guid(2402db094a8db4a489c20213d4fff68e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Ezereal Assets/Ezereal Car Controller/Materials/URP/Electric Truck/Body/Trunk.mat using Guid(2402db094a8db4a489c20213d4fff68e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b5a2d3de4d2936e0e595092e4339fe4') in 0.0217682 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.911320 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro.cginc
+  artifactKey: Guid(407bc68d299748449bbf7f48ee690f8d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMPro.cginc using Guid(407bc68d299748449bbf7f48ee690f8d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'af6350254f3542b0fd82ecf97f7ec1cb') in 0.0145711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+  artifactKey: Guid(c334973cef89a9840b0b0c507e0377ab) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc using Guid(c334973cef89a9840b0b0c507e0377ab) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'abe7ced03eae25efffd37265f486ecc4') in 0.0143774 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000151 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne.json
+  artifactKey: Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne.json using Guid(8f05276190cf498a8153f6cbe761d4e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be26b1f1394b8c2e58d83b04694a8807') in 0.0132121 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+  artifactKey: Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader using Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '229bcf9165655805ca977876d419e52a') in 0.0190371 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000107 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+  artifactKey: Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader using Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter)Shader 'TextMeshPro/Distance Field SSD': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+ -> (artifact id: '763e4e82091fe86a4b41dac2bea4128b') in 0.0149601 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+  artifactKey: Guid(c8d12adcee749c344b8117cf7c7eb912) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader using Guid(c8d12adcee749c344b8117cf7c7eb912) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e2e10ad4cf6eba6064ff34e176e0ca36') in 0.0148404 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+  artifactKey: Guid(f952c082cb03451daed3ee968ac6c63e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset using Guid(f952c082cb03451daed3ee968ac6c63e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f01b2b1c983fa7a9716a0920ae3e6234') in 0.0132591 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+  artifactKey: Guid(8f586378b4e144a9851e7b34d9b748ee) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset using Guid(8f586378b4e144a9851e7b34d9b748ee) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a6639619a1734fd8f1fbd6af96f61fdd') in 0.0647024 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+  artifactKey: Guid(1e3b057af24249748ff873be7fafee47) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader using Guid(1e3b057af24249748ff873be7fafee47) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e1a6c063b09f228bd30287876352ee2e') in 0.014808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+  artifactKey: Guid(c41005c129ba4d66911b75229fd70b45) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset using Guid(c41005c129ba4d66911b75229fd70b45) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bde50653af218f3cb2adf4006712f384') in 0.0215125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/TextMesh Pro/Resources
+  artifactKey: Guid(243e06394e614e5d99fab26083b707fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources using Guid(243e06394e614e5d99fab26083b707fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7c3df6253e41eb504242c2334ca303c7') in 0.0130383 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+  artifactKey: Guid(0178fcb869bafef4690d177d31d17db8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader using Guid(0178fcb869bafef4690d177d31d17db8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '00d41c5facd01f615a3f01bc729dcb42') in 0.0168039 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/TextMesh Pro/Fonts
+  artifactKey: Guid(6ab70aee4d56447429c680537fbf93ed) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Fonts using Guid(6ab70aee4d56447429c680537fbf93ed) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1930ef2e6c8713fd53ce315962236afe') in 0.0114013 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+  artifactKey: Guid(f7ada0af4f174f0694ca6a487b8f543d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader using Guid(f7ada0af4f174f0694ca6a487b8f543d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0b32ca163460b3f9865c323ec64ca6fd') in 0.0128162 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/TextMesh Pro/Resources/Sprite Assets
+  artifactKey: Guid(512a49d95c0c4332bdd98131869c23c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Sprite Assets using Guid(512a49d95c0c4332bdd98131869c23c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8f286b39837dabf14d7d256bfdc653fb') in 0.0120171 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+  artifactKey: Guid(3997e2241185407d80309a82f9148466) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc using Guid(3997e2241185407d80309a82f9148466) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6ccb16a517c914ed63b2ad702eda560b') in 0.0115455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+  artifactKey: Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt using Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '94db7281816ab1312d1519a8b1d53530') in 0.0137594 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+  artifactKey: Guid(f63d574838ccfb44f84acc05fed0af48) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph using Guid(f63d574838ccfb44f84acc05fed0af48) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '734233e3e4b469f220382a6c0fe73722') in 0.016494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+  artifactKey: Guid(cf81c85f95fe47e1a27f6ae460cf182c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Sprite.shader using Guid(cf81c85f95fe47e1a27f6ae460cf182c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c292c388c16140ef6813ff4c3562c735') in 0.0124012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+  artifactKey: Guid(381dcb09d5029d14897e55f98031fca5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt using Guid(381dcb09d5029d14897e55f98031fca5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e6df1ec3cd6d11f2c81d1215320969e3') in 0.012173 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+  artifactKey: Guid(e3265ab4bf004d28a9537516768c1c75) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Fonts/LiberationSans.ttf using Guid(e3265ab4bf004d28a9537516768c1c75) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '49b1ddc55d7c1d83b96ab9fa21b85753') in 0.0171424 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
